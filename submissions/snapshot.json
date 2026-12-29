@@ -3,16 +3,16 @@
   "content_id": "forward-deployed-engineer",
   "content_version": "1.0.2",
   "course_commit": "29e4edfff31eb82f9ea7b401ebed80162f718635",
-  "generated_at": "2026-12-29T09:22:25Z",
+  "generated_at": "2026-12-29T09:22:52Z",
   "installation_id": "72ddeef0-cf4f-4486-af51-4d3d352b00c2",
   "integrity_flags": [],
-  "log_head_hash": "4f3d4bb8667ac43b2f6252d1e1b681ea3eecdf8ae07194b7dea181aa3a7b1951",
-  "log_head_seq": 8,
-  "previous_commit": "c430221e9c57c29e34c72b9a8cfd5c7c2183665d",
-  "previous_snapshot_hash": "c88cd1834f1e86380f71f25628f5953dfb04312c0751d6d8f0d4d1efe5b321cb",
+  "log_head_hash": "2fdcb555df0228b431ace34d291e3d5b085daf91749724ca124e6646541ddb17",
+  "log_head_seq": 9,
+  "previous_commit": "e9a44af797f7ff9d8636e7a022a46cbf63d488de",
+  "previous_snapshot_hash": "ab1d8348b0e6def366726f4e592d6bc7be89367bcc37025c1a109186361bdf42",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "db2b300a-8122-4262-a9ec-b10f80e690b4",
+  "snapshot_id": "e4f71333-22bf-422d-a882-cb598073df98",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -50,9 +50,12 @@
           },
           {
             "activity_id": "d1-fix-quotes",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "d1-order-of-lines",
@@ -148,7 +151,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 7,
+        "activities_passed": 8,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "d01-first-program"
@@ -2960,10 +2963,11 @@
         "module_id": "d27-final-project"
       }
     ],
-    "xp_total": 35
+    "xp_total": 40
   },
   "work_files": [
     "work/d01-first-program/d1-fix-join.py.age",
+    "work/d01-first-program/d1-fix-quotes.py.age",
     "work/d01-first-program/d1-print-heading.py.age",
     "work/d01-first-program/d1-room-cost.py.age"
   ]
